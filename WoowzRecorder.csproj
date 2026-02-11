@@ -7,11 +7,18 @@
         <Configurations>Release</Configurations>
         <Platforms>AnyCPU</Platforms>
         <OutputType>Exe</OutputType>
+
+        <RestoreGraphProjectInput>true</RestoreGraphProjectInput>
+        <RestoreProjectReferences>true</RestoreProjectReferences>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="Woowz11.WoowzLib.Logger" Version="0.0.1" />
-      <PackageReference Include="Woowz11.WoowzLib.Window" Version="0.0.0" />
+        <!--<PackageReference Include="Woowz11.WoowzLib.Logger" Version="0.0.1" />-->
+        <!--<PackageReference Include="Woowz11.WoowzLib.Window" Version="0.0.0" />-->
+
+        <ProjectReference Include="..\WoowzLib\WoowzLib.Core\WoowzLib.Core.csproj" />
+        <ProjectReference Include="..\WoowzLib\WoowzLib.Logger\WoowzLib.Logger.csproj" />
+        <ProjectReference Include="..\WoowzLib\WoowzLib.Window\WoowzLib.Window.csproj" />
     </ItemGroup>
 
 </Project>
